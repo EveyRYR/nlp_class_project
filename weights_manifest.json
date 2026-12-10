@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "repository": "EveyRYR/nlp_class_project",
+  "tag": "course-report-weights-v1",
+  "release_url": "https://github.com/EveyRYR/nlp_class_project/releases/tag/course-report-weights-v1",
+  "assets": [
+    {
+      "name": "rq2-single-positive.safetensors",
+      "display": "单轮正例微调",
+      "group": "rq2",
+      "path": "源码/RQ2/outputs_32/lora_B/adapter/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "a1809ea51b4a4cc97bc0eed20eca4c629e8354903a6e95bd605bd059724cc895",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq2-single-positive.safetensors"
+    },
+    {
+      "name": "rq2-mixed.safetensors",
+      "display": "混合数据微调",
+      "group": "rq2",
+      "path": "源码/RQ2/outputs_32/lora_C/adapter/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "e7e40fced7cee60e86e332a380c91b4adbb570cde91438d579b58e12374d6243",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq2-mixed.safetensors"
+    },
+    {
+      "name": "rq3-ucw-800.safetensors",
+      "display": "UCW，累计 800 条轨迹",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/multiturn-v2-b0-train/checkpoint-100/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "d8831f48036b49886accb182cd819585713e144eb794f55bb4df435485415f40",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-ucw-800.safetensors"
+    },
+    {
+      "name": "rq3-ucw-4000.safetensors",
+      "display": "UCW，累计 4000 条轨迹",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/multiturn-v2-b0-train/checkpoint-500/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "cfd7364d1fb123caa70a5616421f86ede7cb37294f41134f11e9373f60b7c502",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-ucw-4000.safetensors"
+    },
+    {
+      "name": "rq3-fcw-800.safetensors",
+      "display": "FCW，累计 800 条轨迹",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/multiturn-v2-b1-train/checkpoint-100/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "319ab31ea2eb88cd78883323d2c9c757bed2689f539c272efd1721985f02627a",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-fcw-800.safetensors"
+    },
+    {
+      "name": "rq3-fcw-4000.safetensors",
+      "display": "FCW，累计 4000 条轨迹",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/multiturn-v2-b1-train/checkpoint-500/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "a9c39d11ba020828432f91a07f91a2400cfdeb875372a2ed4c7dc2d00c26f816",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-fcw-4000.safetensors"
+    },
+    {
+      "name": "rq3-hyper-ucw-1e-4-704.safetensors",
+      "display": "UCW，LR 1e-4，累计 704 条轨迹",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/rq3-followup-h-b0-lr1-train/checkpoint-88/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "578e344723de8587eb0340027f606e97e46f2689687cd71d784fb153826de2cb",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-hyper-ucw-1e-4-704.safetensors"
+    },
+    {
+      "name": "rq3-hyper-ucw-2e-5-400.safetensors",
+      "display": "UCW，LR 2e-5，累计 400 条轨迹",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/rq3-followup-h-b0-lr2-train/checkpoint-50/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "1de703a09618c7c19ab3a1cd2bc7f1f3beb409bd736df30228d0674ea0296b79",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-hyper-ucw-2e-5-400.safetensors"
+    },
+    {
+      "name": "rq3-hyper-ucw-5e-5-704.safetensors",
+      "display": "UCW，LR 5e-5，累计 704 条轨迹",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/rq3-followup-h-b0-lr5-train/checkpoint-88/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "514c30174a959e0b7edfcfc3d6f6992977c15af32f2dfe89977dbf295a81f0f3",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-hyper-ucw-5e-5-704.safetensors"
+    },
+    {
+      "name": "rq3-hyper-fcw-1e-4-800.safetensors",
+      "display": "FCW，LR 1e-4，累计 800 条轨迹",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/rq3-followup-h-b1-lr1-train/checkpoint-100/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "7c4289d2b5a371fb2f9d1db794cc6848de102edaf79e2324c1f4c080ceef5f0b",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-hyper-fcw-1e-4-800.safetensors"
+    },
+    {
+      "name": "rq3-hyper-fcw-2e-5-800.safetensors",
+      "display": "FCW，LR 2e-5，累计 800 条轨迹",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/rq3-followup-h-b1-lr2-train/checkpoint-100/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "518dc031cf3de62308fada09db517bda85a0358cdfd3d2a1b02e78f3b73d24d9",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-hyper-fcw-2e-5-800.safetensors"
+    },
+    {
+      "name": "rq3-hyper-fcw-5e-5-704.safetensors",
+      "display": "FCW，LR 5e-5，累计 704 条轨迹",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/rq3-followup-h-b1-lr5-train/checkpoint-88/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "35241d76e2a70b4e3175410ee32bedd2e4edd1090401221a8a1160cab28c1081",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-hyper-fcw-5e-5-704.safetensors"
+    },
+    {
+      "name": "rq3-fcw-ea-48.safetensors",
+      "display": "FCW + EA，新增 48 条",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/rq3-repair-v1-oldb1-r1-train/checkpoint-6/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "0bff7ba1845417b7fcdc9c93daeed8e324a2ab6a22843e58e3f937e8d6456e87",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-fcw-ea-48.safetensors"
+    },
+    {
+      "name": "rq3-fcw-ea-st-48.safetensors",
+      "display": "FCW + EA + ST，新增 48 条",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/rq3-repair-v1-oldb1-r2-train/checkpoint-6/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "e140f30c5f01bd90c68f7fb29ec8e38d82d12caa6eaf358c1753340d6e7d88f6",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-fcw-ea-st-48.safetensors"
+    },
+    {
+      "name": "rq3-fcw-ea-st-mtr-8.safetensors",
+      "display": "FCW + EA + ST + MTR，新增 8 条",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/rq3-repair-v1-oldb1-r3-train/checkpoint-1/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "319ab31ea2eb88cd78883323d2c9c757bed2689f539c272efd1721985f02627a",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-fcw-ea-st-mtr-8.safetensors"
+    },
+    {
+      "name": "rq3-fcw-ea-st-mtr-280.safetensors",
+      "display": "FCW + EA + ST + MTR，新增 280 条",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/rq3-repair-v1-oldb1-r3-train/checkpoint-35/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "7cc756e208b693e1a14873a7225b70ae1e81f5e84b0d518ca94e0ef9f74f538b",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-fcw-ea-st-mtr-280.safetensors"
+    },
+    {
+      "name": "rq3-fcw-ea-st-mtr-400.safetensors",
+      "display": "FCW + EA + ST + MTR，新增 400 条",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/rq3-repair-v1-oldb1-r3-train/checkpoint-50/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "0b1668c3a49b209f924b3970579a6ce1ca392241597db604017fd498cd187a19",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-fcw-ea-st-mtr-400.safetensors"
+    },
+    {
+      "name": "rq3-fcw-ea-st-mtr-48.safetensors",
+      "display": "FCW + EA + ST + MTR，新增 48 条",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/rq3-repair-v1-oldb1-r3-train/checkpoint-6/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "4abeffe5c3217913b4aba0888c31e533f60bbcf228ace53c958be606f6916cf0",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-fcw-ea-st-mtr-48.safetensors"
+    },
+    {
+      "name": "rq3-fcw-ea-mtr-48.safetensors",
+      "display": "FCW + EA + MTR，新增 48 条",
+      "group": "rq3",
+      "path": "源码/RQ3/weights/rq3-repair-v1-oldb1-r4-train/checkpoint-6/adapter_model.safetensors",
+      "bytes": 69782384,
+      "sha256": "eb7410458bf6980c8586a8f6671f371a177ae2f7b25280f653dc823809d260bb",
+      "url": "https://github.com/EveyRYR/nlp_class_project/releases/download/course-report-weights-v1/rq3-fcw-ea-mtr-48.safetensors"
+    }
+  ]
+}
